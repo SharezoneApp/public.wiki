@@ -13,3 +13,10 @@ The CLA Assistant will post a message to your Pull-Request on GitHub if you try 
 Additionally you can visit the CLA assistant via this link (TODO: Add link).  
 
 For legal reasons, this submission method is currently not supported for legal entities.
+
+### Not owning Copyright in the entire work
+From the CLA:  
+> (d) You have followed the instructions in https://cla.sharezone.net, if You do not own the Copyright in the entire work of authorship Submitted.
+
+If you don't own the Copyright of the entire work of authorship that you want to submit we currently can't take your contribution / submission.  
+Please notify us if this is case. You must not the sign the CLA and should remove your submission (e.g. close the PR) in this case.
