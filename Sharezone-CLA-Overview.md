@@ -1,5 +1,3 @@
-# Sharezone CLA
-
 We require contributors to Sharezone to sign the Contributor License Agreement (CLA) for all non-trivial contributions. Note that you retain full ownership of your contributions at all times. We only require a copyright license, not a copyright assignment.
 
 ## Agreement Text
