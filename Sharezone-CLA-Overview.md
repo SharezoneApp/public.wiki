@@ -14,7 +14,7 @@ Additionally you can visit the CLA assistant via this link (TODO: Add link).
 
 For legal reasons, this submission method is currently not supported for legal entities.
 
-### Not owning Copyright in the entire work
+### Not owning Copyright in the entire work of authorship Submitted
 From the CLA:  
 > (d) You have followed the instructions in https://cla.sharezone.net, if You do not own the Copyright in the entire work of authorship Submitted.
 
