@@ -1,7 +1,7 @@
 We require contributors to Sharezone to sign the Contributor License Agreement (CLA) for all non-trivial contributions. Note that you retain full ownership of your contributions at all times. We only require a copyright license, not a copyright assignment.
 
 ## Agreement Text
-For private persons: [Sharezone Individual Contributor License Agreement](https://gist.github.com/Jonas-Sander/263b24b832db588be60fc3d2df3da82d)
+For private persons: [Sharezone Individual Contributor License Agreement](https://gist.github.com/Jonas-Sander/e0654dfdfecb265664923fae85b56fff)
 
 For legal entities (or if you’re submitting a contribution on behalf of your employer): NOT CURRENTLY AVAILABLE - please write an email to support@sharezone.net
 
