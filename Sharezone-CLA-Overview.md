@@ -10,7 +10,7 @@ Online via CLA Assistant
 
 As a private person (an “individual”), you can sign the CLA through CLA Assistant if you have a GitHub account.        
 The CLA Assistant will post a message to your Pull-Request on GitHub if you try to open a PR to a Sharezone repository that requires a signed CLA.   
-Additionally you can visit the CLA assistant via this link (TODO: Add link).  
+Additionally you can visit the CLA assistant via [this link](https://cla-assistant.io/SharezoneApp/sharezone-app).  
 
 For legal reasons, this submission method is currently not supported for legal entities.
 
